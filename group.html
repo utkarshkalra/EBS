@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cocktail Families — Study Guide</title>
+<style>
+:root{--bg:#101713;--panel:#1b2721;--panel2:#223129;--ink:#f7f2e8;--muted:#b9c4b8;--gold:#e6bd72;--line:#3a4a3e;--mint:#a9d7b5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#314637 0,#101713 42%);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;padding:22px 14px 48px}
+main{max-width:850px;margin:auto}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.13em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(30px,7vw,48px);line-height:1.05;margin:8px 0}.intro{color:var(--muted);max-width:650px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.toolbar input{flex:1;min-width:210px;background:#0d1510;border:1px solid var(--line);border-radius:12px;padding:13px 15px;color:var(--ink);font:inherit}
+button{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 13px;font:inherit;cursor:pointer}button:hover{border-color:var(--gold)}
+.family{background:linear-gradient(145deg,#1d2b23,#17221c);border:1px solid var(--line);border-radius:18px;margin:12px 0;overflow:hidden;box-shadow:0 8px 24px #0003}
+summary{list-style:none;cursor:pointer;padding:17px;display:flex;align-items:center;gap:13px}summary::-webkit-details-marker{display:none}
+.icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#314536;font-size:25px;flex:none}
+.sumtext{flex:1;min-width:0}.sumtext strong{display:block;font-size:17px}.sumtext small{display:block;color:var(--muted);margin-top:2px}.chev{color:var(--gold);font-size:20px;transition:.2s}details[open] .chev{transform:rotate(180deg)}
+.content{padding:0 17px 18px;border-top:1px solid var(--line)}.common{background:#111b15;border:1px solid #34483a;border-radius:12px;padding:12px 14px;margin:14px 0}
+.label{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);font-weight:800}.common p{margin:4px 0 0;font-weight:650}
+ul{margin:8px 0 12px;padding-left:20px}li{margin:5px 0}.hint{color:var(--mint);font-size:14px;margin:10px 0 0}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.tag{font-size:12px;border:1px solid #49604e;border-radius:20px;padding:3px 9px;color:#d7e5d8}
+.note{color:var(--muted);font-size:13px;margin:24px 2px}.empty{display:none;text-align:center;color:var(--muted);padding:25px}
+@media(min-width:650px){body{padding-top:34px}summary{padding:19px 21px}.content{padding:0 21px 20px}}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">Bartending study companion</div>
+<h1>Cocktail Families 🍸</h1>
+<p class="intro">Learn the shared ingredients first, then remember the one or two ingredients that make each cocktail different. Open a family to study it.</p>
+<div class="toolbar">
+<input id="search" type="search" placeholder="Search a family or cocktail…">
+<button id="openAll">Open all</button><button id="closeAll">Close all</button>
+</div>
+<div id="families">
+<details class="family" open>
+<summary><span class="icon">🍋</span><span class="sumtext"><strong>Gin + citrus + sweetener</strong><small>Fresh, bright gin cocktails</small></span><span class="chev">⌄</span></summary>
+<div class="content"><div class="common"><div class="label">Common ingredient pattern</div><p>Gin + lemon/lime + sugar syrup (or cordial)</p></div>
+<div class="label">Cocktails</div><ul><li><b>Tom Collins</b> — lemon, sugar syrup, soda water</li><li><b>Bramble</b> — lemon, sugar syrup, crème de mûre</li><li><b>Gin Basil Smash</b> — lemon, sugar syrup, basil</li><li><b>Southside</b> — lime, sugar syrup, mint</li><li><b>White Lady</b> — lemon, sugar syrup, triple sec</li><li><b>French 75</b> — lemon, sugar syrup, Champagne</li><li><b>Clover Club</b> — lemon, raspberry purée, foamer</li><li><b>Gimlet</b> — lime cordial</li><li><b>Last Word</b> — lime, Maraschino, green Chartreuse</li></ul>
+<p class="hint">Recall cue: Gin is the base; citrus and sweetener are the familiar backbone. Clover Club adds raspberry + foamer.</p></div></details>
+
+<details class="family">
+<summary><span class="icon">🥚</span><span class="sumtext"><strong>Foamer + lemon + sugar syrup</strong><small>The sour-style family</small></span><span class="chev">⌄</span></summary>
+<div class="content"><div class="common"><div class="label">Common ingredient pattern</div><p>Foamer + fresh lemon juice + sugar syrup</p></div><div class="label">Cocktails</div><ul><li><b>Amaretto Sour</b> — Amaretto + aromatic bitters</li><li><b>Whiskey Sour</b> — Bourbon + aromatic bitters</li><li><b>Continental Sour</b> — Bourbon + aromatic bitters + ruby port float</li></ul><p class="hint">Recall cue: same sour structure; change the main spirit/liqueur. Continental Sour gets a port float.</p></div></details>
+
+<details class="family">
+<summary><span class="icon">🍹</span><span class="sumtext"><strong>Rum + lime</strong><small>Island-style and refreshing drinks</small></span><span class="chev">⌄</span></summary>
+<div class="content"><div class="common"><div class="label">Common ingredient pattern</div><p>Rum + fresh lime juice (or lime wedges)</p></div><div class="label">Cocktails</div><ul><li><b>Daiquiri</b> — light rum, lime, sugar syrup</li><li><b>Hemingway Daiquiri</b> — light rum, lime, Maraschino, grapefruit</li><li><b>Cuba Libre</b> — light rum, lime, Coca-Cola</li><li><b>Mojito</b> — light rum, lime wedges, mint, sugar syrup, soda</li><li><b>Dark & Stormy</b> — dark rum, lime, ginger beer</li><li><b>Mai Tai</b> — dark rum, lime, triple sec, orgeat, overproof rum</li><li><b>Piña Colada</b> — light rum, lime, coconut and pineapple</li><li><b>Zombie</b> — light/dark/overproof rum, lime and other mixers</li></ul><p class="hint">Recall cue: rum + lime is the anchor. The mixer or fruit tells you which one it is.</p></div></details>
+
+<details class="family">
+<summary><span class="icon">🌵</span><span class="sumtext"><strong>Tequila + citrus</strong><small>Agave cocktails</small></span><span class="chev">⌄</span></summary>
+<div class="content"><div class="common"><div class="label">Common ingredient pattern</div><p>Tequila + fresh lime juice</p></div><div class="label">Cocktails</div><ul><li><b>Margarita</b> — triple sec + sugar syrup</li><li><b>Paloma</b> — pink grapefruit juice + sugar syrup + soda</li><li><b>El Diablo</b> — crème de cassis + ginger ale</li><li><b>Long Island Iced Tea</b> — tequila joins vodka, rum, gin, triple sec, lemon, syrup and cola</li></ul><p class="hint">Recall cue: tequila + lime; grapefruit points to Paloma, orange liqueur points to Margarita.</p></div></details>
+
+<details class="family">
+<summary><span class="icon">🥃</span><span class="sumtext"><strong>Whisky + bitters / vermouth</strong><small>Stirred, spirit-forward cocktails</small></span><span class="chev">⌄</span></summary>
+<div class="content"><div class="common"><div class="label">Common ingredient pattern</div><p>Bourbon or Scotch + aromatic bitters and/or sweet vermouth</p></div><div class="label">Cocktails</div><ul><li><b>Old Fashioned</b> — Bourbon + aromatic bitters + sugar syrup</li><li><b>Manhattan (Sweet)</b> — Bourbon + sweet vermouth + aromatic bitters</li><li><b>Rob Roy</b> — Scotch + sweet vermouth + aromatic bitters</li><li><b>Blood & Sand</b> — Scotch + sweet vermouth + cherry brandy + orange juice</li><li><b>Mint Julep</b> — Bourbon + mint + bittered sugar cube</li><li><b>Horse's Neck</b> — Bourbon + ginger ale + aromatic bitters</li></ul><p class="hint">Recall cue: Manhattan = Bourbon; Rob Roy = Scotch. Both use sweet vermouth + bitters.</p></div></details>
+
+<details class="family">
+<summary><span class="icon">🍊</span><span class="sumtext"><strong>Sweet vermouth + Campari</strong><small>Bittersweet aperitif pair</small></span><span class="chev">⌄</span></summary>
+<div class="content"><div class="common"><div class="label">Common ingredient pattern</div><p>Sweet vermouth + Campari</p></div><div class="label">Cocktails</div><ul><li><b>Negroni</b> — gin + sweet vermouth + Campari</li><li><b>Americano</b> — sweet vermouth + Campari + soda water</li></ul><p class="hint">Recall cue: Negroni gets gin; Americano gets soda.</p></div></details>
+
+<details class="family">
+<summary><span class="icon">☕</span><span class="sumtext"><strong>Vodka + coffee liqueur</strong><small>Dark coffee cocktails</small></span><span class="chev">⌄</span></summary>
+<div class="content"><div class="common"><div class="label">Common ingredient pattern</div><p>Vodka + coffee liqueur</p></div><div class="label">Cocktails</div><ul><li><b>Black Russian</b> — vodka + coffee liqueur</li><li><b>White Russian</b> — Black Russian + milk</li><li><b>Espresso Martini</b> — espresso + sugar syrup added</li><li><b>Screaming Orgasm</b> — adds Amaretto, Baileys and milk</li></ul><p class="hint">Recall cue: Black = no milk; White = milk; Espresso = coffee shot; Screaming Orgasm = extra liqueurs + milk.</p></div></details>
+
+<details class="family">
+<summary><span class="icon">🍒</span><span class="sumtext"><strong>Vodka + fruit / cranberry</strong><small>Fruity vodka cocktails</small></span><span class="chev">⌄</span></summary>
+<div class="content"><div class="common"><div class="label">Common ingredient pattern</div><p>Vodka + fruit liqueur or fruit juice</p></div><div class="label">Cocktails</div><ul><li><b>Sex on the Beach</b> — peach liqueur + cranberry + orange</li><li><b>Woo Woo</b> — peach liqueur + cranberry</li><li><b>Cosmopolitan</b> — triple sec + lime + cranberry</li><li><b>French Martini</b> — Chambord + pineapple</li><li><b>Apple Martini</b> — apple liqueur + lemon + sugar syrup</li><li><b>Lemon Drop</b> — lemon + sugar syrup</li><li><b>Kamikaze</b> — triple sec + lime</li><li><b>Moscow Mule</b> — lime + ginger beer</li></ul><p class="hint">Recall cue: peach + cranberry = Woo Woo; add orange juice = Sex on the Beach.</p></div></details>
+
+<details class="family">
+<summary><span class="icon">🥂</span><span class="sumtext"><strong>Sparkling wine / Champagne</strong><small>Light, bubbly cocktails</small></span><span class="chev">⌄</span></summary>
+<div class="content"><div class="common"><div class="label">Common ingredient pattern</div><p>Champagne or Prosecco as the sparkling element</p></div><div class="label">Cocktails</div><ul><li><b>French 75</b> — gin + lemon + sugar syrup + Champagne</li><li><b>Mimosa</b> — orange juice + Champagne</li><li><b>Bellini</b> — peach purée + peach liqueur + Prosecco</li><li><b>Kir Royal</b> — crème de cassis + Champagne</li><li><b>Classic Champagne Cocktail</b> — Cognac + bittered sugar cube + Champagne</li><li><b>Aperol Spritz</b> — Prosecco + Aperol + soda water</li><li><b>Pornstar Martini</b> — passionfruit + vanilla + vodka, with Brut Champagne</li></ul><p class="hint">Recall cue: bubbles are the shared feature; fruit or liqueur identifies the drink.</p></div></details>
+
+<details class="family">
+<summary><span class="icon">🥥</span><span class="sumtext"><strong>Tropical fruit + creamy / exotic</strong><small>Juicy, layered and holiday-style drinks</small></span><span class="chev">⌄</span></summary>
+<div class="content"><div class="common"><div class="label">Common ingredient pattern</div><p>Fruit juices or purées; often pineapple, citrus or coconut</p></div><div class="label">Cocktails</div><ul><li><b>Piña Colada</b> — rum + pineapple + coconut</li><li><b>Mai Tai</b> — rum + lime + orgeat + triple sec</li><li><b>Singapore Sling</b> — gin + pineapple + lime + several liqueurs</li><li><b>Zombie</b> — multiple rums + lime + grapefruit + grenadine + cinnamon syrup</li><li><b>French Martini</b> — vodka + Chambord + pineapple</li><li><b>Brandy Alexander</b> — brandy + dark cacao liqueur + milk</li></ul><p class="hint">Recall cue: pineapple often signals tropical; coconut cream makes Piña Colada unmistakable.</p></div></details>
+
+<details class="family">
+<summary><span class="icon">🍸</span><span class="sumtext"><strong>Other useful ingredient links</strong><small>Smaller clusters worth remembering</small></span><span class="chev">⌄</span></summary>
+<div class="content"><div class="common"><div class="label">Triple sec + citrus</div><p>Margarita, Sidecar, White Lady, Cosmopolitan, Kamikaze, Lynchburg Lemonade, Long Island Iced Tea</p></div><div class="common"><div class="label">Peach</div><p>Sex on the Beach, Woo Woo, Bellini</p></div><div class="common"><div class="label">Maraschino</div><p>Hemingway Daiquiri, Last Word, Martinez</p></div><div class="common"><div class="label">Ginger mixer</div><p>El Diablo (ginger ale), Horse's Neck (ginger ale), Dark & Stormy (ginger beer), Moscow Mule (ginger beer)</p></div><div class="common"><div class="label">Cognac / brandy</div><p>Sidecar, Sazerac, Classic Champagne Cocktail, Brandy Alexander</p></div></div></details>
+</div>
+<p class="note">Study note: Families are memory aids based on shared ingredients, not strict recipe categories. A cocktail can belong to more than one family. Use your book for exact measurements, glassware, ice, method and garnish.</p>
+</main>
+<script>
+const search=document.getElementById('search'), cards=[...document.querySelectorAll('details.family')];
+search.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();cards.forEach(c=>{const hit=c.innerText.toLowerCase().includes(q);c.style.display=hit?'':'none';if(q&&hit)c.open=true;});});
+document.getElementById('openAll').onclick=()=>cards.forEach(c=>{if(c.style.display!=='none')c.open=true;});
+document.getElementById('closeAll').onclick=()=>cards.forEach(c=>c.open=false);
+</script></body></html>
